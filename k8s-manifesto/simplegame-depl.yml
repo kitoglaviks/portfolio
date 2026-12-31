@@ -23,6 +23,9 @@ spec:
         fsGroup: 1000
         seccompProfile:
           type: RuntimeDefault
+      imagePullSecrets:
+        secretKeyRef:
+          - name: registry-secret
       containers:
       - name: simple-game
         image: registry.envelope-project.xyz/simple-game:1.0
