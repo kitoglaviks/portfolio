@@ -88,3 +88,8 @@ spec:
   resources:
     requests:
       storage: 1Gi
+---
+apiVersion: v1
+kind: namespace
+metadata:
+  name: simple-game
